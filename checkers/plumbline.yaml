@@ -1,0 +1,28 @@
+description: |
+  **Plumbline** is a Lean 4 kernel written in Rust, without dependencies and
+  without `unsafe`. It was written by an AI agent under human direction.
+
+  It evaluates terms to shared values and never substitutes into a term. Equal
+  values have the same number, so what was found out about one is found again,
+  also by later declarations. This design was learned from
+  [hyperlean](https://github.com/seanyang0813/hyperlean),
+  [gruszka](https://github.com/jasisz/gruszka) and
+  [AITP](https://github.com/wogikaze/AITP); the code is its own.
+
+  Uses of one definition are compared by their arguments and by unfolding, in
+  turns with a growing number of steps. Steps are counted, not timed, and the
+  number of threads never changes the answer.
+
+  It does not trust the prelude: `Nat` and `ByteArray` operations are computed
+  directly only after the file's own definitions were recognised, by their
+  recursion equations or by a digest of the definition in a Lean release.
+  Otherwise it unfolds them or declines. It reads export format 3.2 and
+  declines older ones.
+language: rust
+version: "0.1.0"
+url: https://github.com/sethdford/plumbline
+ref: main
+rev: 35796d5774947c38ee97ff242bba416b76879e5b
+build: cargo build --release --locked
+run: ./target/release/plumbline --threads 4 "$IN"
+threads: 4
