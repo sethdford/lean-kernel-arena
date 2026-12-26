@@ -22,7 +22,7 @@ language: rust
 version: "0.1.0"
 url: https://github.com/sethdford/plumbline
 ref: main
-rev: 35796d5774947c38ee97ff242bba416b76879e5b
+rev: 405188bf96bb4c0358916f540c88a19cc0b4aad7
 build: cargo build --release --locked
 run: ./target/release/plumbline --threads 4 "$IN"
 threads: 4
