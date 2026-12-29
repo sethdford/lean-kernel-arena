@@ -1,0 +1,14 @@
+description: |
+  A checker in Rust without dependencies, written by Claude.
+  It evaluates terms instead of substituting into them, generates recursors itself and compares them
+  with the file, and computes with number literals only after it has recognised the file's own
+  definition of the operation. It also reads export format 3.1. It is tested, not verified.
+version: "1.3.0"
+language: rust
+url: https://github.com/sethdford/dual-kernel-tc
+ref: main
+rev: 7a16dbe5ff1c0d241bb509f785075c8ff0bfad3d
+build: |
+  cargo build --release --locked
+run: ./target/release/dual-kernel-tc --arena --threads 4 "$IN"
+threads: 4
