@@ -1,0 +1,1 @@
+{"description": "The correct twin of `bad/ill-typed-inner-binder`. That file is for this mistake: The type of a variable reduces to the right one but is not well typed itself, in a function applied where it stands."}

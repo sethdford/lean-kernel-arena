@@ -1,0 +1,1 @@
+{"description": "The correct twin of `bad/undeclared-level-known-from-elsewhere`. That file is for this mistake: A stored term with a level parameter was checked in a declaration that has the parameter."}

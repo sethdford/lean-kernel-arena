@@ -1,0 +1,1 @@
+{"description": "The correct twin of `bad/function-at-another-level`. That file is for this mistake: The value of a function is remembered without the levels it was found for, after many uses at other levels."}

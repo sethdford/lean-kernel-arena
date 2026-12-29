@@ -1,0 +1,1 @@
+{"description": "The correct twin of `bad/levels-of-an-argument`. That file is for this mistake: An argument of this type at one level is taken where the type is wanted at another."}

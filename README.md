@@ -101,6 +101,7 @@ To contribute a test, create a YAML file in the `tests/` directory.  See `schema
 * `perf/`: small inputs that expose algorithmic performance problems.
 * `tutorial/`: one small test per feature of the type theory, generated from `tutorial/Tutorial.lean`.
 * `renovation/`: small tests for the kernel logic renovation ([Lean issue #14977](https://github.com/leanprover/lean4/issues/14977)): the per-inductive feature flags of export format 3.2.0 ([Lean PR #16595](https://github.com/leanprover/lean4/pull/16595)), complete level comparison, the extended eta rules, quotients and byte array literals, generated from `renovation/Renovation.lean` (see `renovation/README.md`).
+* `slips/`: pairs of small files, one wrong in one place and one correct, each for one mistake that a checker could make (see `slips/README.md`).
 * `other/`: synthetic tests of a specific check (accept or reject) that do not fit the above.
 
 Tests can be defined in several ways:

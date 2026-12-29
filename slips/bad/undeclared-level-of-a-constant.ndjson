@@ -1,0 +1,37 @@
+{"meta":{"exporter":{"name":"lean4export","version":"3.2.0"},"format":{"version":"3.2.0"},"lean":{"githash":"generated","version":"4.38.0-rc1"}}}
+{"in": 1, "str": {"pre": 0, "str": "F"}}
+{"ie": 0, "sort": 0}
+{"ie": 1, "bvar": 0}
+{"in": 2, "str": {"pre": 0, "str": "x"}}
+{"ie": 2, "forallE": {"type": 0, "body": 1, "name": 2, "binderInfo": "default"}}
+{"def": {"name": 1, "levelParams": [], "type": 0, "value": 2, "all": [1], "hints": {"regular": 1}, "safety": "safe"}}
+{"in": 3, "str": {"pre": 0, "str": "T"}}
+{"ie": 3, "bvar": 1}
+{"ie": 4, "forallE": {"type": 1, "body": 3, "name": 2, "binderInfo": "default"}}
+{"ie": 5, "forallE": {"type": 0, "body": 4, "name": 2, "binderInfo": "default"}}
+{"def": {"name": 3, "levelParams": [], "type": 0, "value": 5, "all": [3], "hints": {"regular": 1}, "safety": "safe"}}
+{"in": 4, "str": {"pre": 0, "str": "yes"}}
+{"ie": 6, "const": {"name": 3, "us": []}}
+{"ie": 7, "lam": {"type": 1, "body": 1, "name": 2, "binderInfo": "default"}}
+{"ie": 8, "lam": {"type": 0, "body": 7, "name": 2, "binderInfo": "default"}}
+{"thm": {"name": 4, "levelParams": [], "type": 6, "value": 8, "all": [4]}}
+{"in": 5, "str": {"pre": 0, "str": "E"}}
+{"in": 6, "str": {"pre": 0, "str": "u"}}
+{"il": 1, "param": 6}
+{"ie": 9, "sort": 1}
+{"ie": 10, "bvar": 2}
+{"ie": 11, "forallE": {"type": 10, "body": 0, "name": 2, "binderInfo": "default"}}
+{"ie": 12, "app": {"fn": 1, "arg": 10}}
+{"ie": 13, "app": {"fn": 3, "arg": 10}}
+{"ie": 14, "forallE": {"type": 12, "body": 13, "name": 2, "binderInfo": "default"}}
+{"ie": 15, "forallE": {"type": 11, "body": 14, "name": 2, "binderInfo": "default"}}
+{"ie": 16, "forallE": {"type": 3, "body": 15, "name": 2, "binderInfo": "default"}}
+{"ie": 17, "forallE": {"type": 1, "body": 16, "name": 2, "binderInfo": "default"}}
+{"ie": 18, "forallE": {"type": 9, "body": 17, "name": 2, "binderInfo": "default"}}
+{"def": {"name": 5, "levelParams": [6], "type": 0, "value": 18, "all": [5], "hints": {"regular": 1}, "safety": "safe"}}
+{"in": 7, "str": {"pre": 0, "str": "use"}}
+{"ie": 19, "const": {"name": 4, "us": []}}
+{"ie": 20, "lam": {"type": 0, "body": 19, "name": 2, "binderInfo": "default"}}
+{"ie": 21, "const": {"name": 5, "us": [1]}}
+{"ie": 22, "app": {"fn": 20, "arg": 21}}
+{"thm": {"name": 7, "levelParams": [], "type": 6, "value": 22, "all": [7]}}

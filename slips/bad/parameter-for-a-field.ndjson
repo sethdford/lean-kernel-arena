@@ -1,0 +1,64 @@
+{"meta":{"exporter":{"name":"lean4export","version":"3.2.0"},"format":{"version":"3.2.0"},"lean":{"githash":"generated","version":"4.38.0-rc1"}}}
+{"in": 1, "str": {"pre": 0, "str": "F"}}
+{"ie": 0, "sort": 0}
+{"ie": 1, "bvar": 0}
+{"in": 2, "str": {"pre": 0, "str": "x"}}
+{"ie": 2, "forallE": {"type": 0, "body": 1, "name": 2, "binderInfo": "default"}}
+{"def": {"name": 1, "levelParams": [], "type": 0, "value": 2, "all": [1], "hints": {"regular": 1}, "safety": "safe"}}
+{"in": 3, "str": {"pre": 0, "str": "T"}}
+{"ie": 3, "bvar": 1}
+{"ie": 4, "forallE": {"type": 1, "body": 3, "name": 2, "binderInfo": "default"}}
+{"ie": 5, "forallE": {"type": 0, "body": 4, "name": 2, "binderInfo": "default"}}
+{"def": {"name": 3, "levelParams": [], "type": 0, "value": 5, "all": [3], "hints": {"regular": 1}, "safety": "safe"}}
+{"in": 4, "str": {"pre": 0, "str": "yes"}}
+{"ie": 6, "const": {"name": 3, "us": []}}
+{"ie": 7, "lam": {"type": 1, "body": 1, "name": 2, "binderInfo": "default"}}
+{"ie": 8, "lam": {"type": 0, "body": 7, "name": 2, "binderInfo": "default"}}
+{"thm": {"name": 4, "levelParams": [], "type": 6, "value": 8, "all": [4]}}
+{"in": 5, "str": {"pre": 0, "str": "Cell"}}
+{"il": 1, "succ": 0}
+{"ie": 9, "sort": 1}
+{"ie": 10, "forallE": {"type": 0, "body": 9, "name": 2, "binderInfo": "default"}}
+{"in": 6, "str": {"pre": 5, "str": "mk"}}
+{"ie": 11, "const": {"name": 5, "us": []}}
+{"ie": 12, "app": {"fn": 11, "arg": 3}}
+{"ie": 13, "forallE": {"type": 0, "body": 12, "name": 2, "binderInfo": "default"}}
+{"ie": 14, "forallE": {"type": 0, "body": 13, "name": 2, "binderInfo": "default"}}
+{"in": 7, "str": {"pre": 5, "str": "rec"}}
+{"in": 8, "str": {"pre": 0, "str": "u"}}
+{"ie": 15, "app": {"fn": 11, "arg": 1}}
+{"il": 2, "param": 8}
+{"ie": 16, "sort": 2}
+{"ie": 17, "forallE": {"type": 15, "body": 16, "name": 2, "binderInfo": "default"}}
+{"ie": 18, "const": {"name": 6, "us": []}}
+{"ie": 19, "bvar": 2}
+{"ie": 20, "app": {"fn": 18, "arg": 19}}
+{"ie": 21, "app": {"fn": 20, "arg": 1}}
+{"ie": 22, "app": {"fn": 3, "arg": 21}}
+{"ie": 23, "forallE": {"type": 0, "body": 22, "name": 2, "binderInfo": "default"}}
+{"ie": 24, "app": {"fn": 11, "arg": 19}}
+{"ie": 25, "app": {"fn": 19, "arg": 1}}
+{"ie": 26, "forallE": {"type": 24, "body": 25, "name": 2, "binderInfo": "default"}}
+{"ie": 27, "forallE": {"type": 23, "body": 26, "name": 2, "binderInfo": "default"}}
+{"ie": 28, "forallE": {"type": 17, "body": 27, "name": 2, "binderInfo": "default"}}
+{"ie": 29, "forallE": {"type": 0, "body": 28, "name": 2, "binderInfo": "default"}}
+{"ie": 30, "app": {"fn": 3, "arg": 1}}
+{"ie": 31, "lam": {"type": 0, "body": 30, "name": 2, "binderInfo": "default"}}
+{"ie": 32, "lam": {"type": 23, "body": 31, "name": 2, "binderInfo": "default"}}
+{"ie": 33, "lam": {"type": 17, "body": 32, "name": 2, "binderInfo": "default"}}
+{"ie": 34, "lam": {"type": 0, "body": 33, "name": 2, "binderInfo": "default"}}
+{"inductive": {"types": [{"name": 5, "levelParams": [], "type": 10, "all": [5], "isUnsafe": false, "numNested": 0, "ctors": [6], "numParams": 1, "numIndices": 0, "isRec": false, "isK": false, "isImpredicative": false, "hasProjections": true, "hasEta": true, "hasLargeElim": true}], "ctors": [{"name": 6, "levelParams": [], "type": 14, "induct": 5, "isUnsafe": false, "cidx": 0, "numParams": 1, "numFields": 1}], "recs": [{"name": 7, "levelParams": [8], "type": 29, "all": [5], "isUnsafe": false, "k": false, "numMotives": 1, "numMinors": 1, "numParams": 1, "numIndices": 0, "rules": [{"ctor": 6, "nfields": 1, "rhs": 34}]}]}}
+{"in": 9, "str": {"pre": 0, "str": "false"}}
+{"ie": 35, "const": {"name": 7, "us": [1]}}
+{"ie": 36, "app": {"fn": 35, "arg": 6}}
+{"ie": 37, "app": {"fn": 11, "arg": 6}}
+{"ie": 38, "lam": {"type": 37, "body": 0, "name": 2, "binderInfo": "default"}}
+{"ie": 39, "app": {"fn": 36, "arg": 38}}
+{"ie": 40, "lam": {"type": 0, "body": 1, "name": 2, "binderInfo": "default"}}
+{"ie": 41, "app": {"fn": 39, "arg": 40}}
+{"ie": 42, "app": {"fn": 18, "arg": 6}}
+{"ie": 43, "const": {"name": 1, "us": []}}
+{"ie": 44, "app": {"fn": 42, "arg": 43}}
+{"ie": 45, "app": {"fn": 41, "arg": 44}}
+{"ie": 46, "const": {"name": 4, "us": []}}
+{"thm": {"name": 9, "levelParams": [], "type": 45, "value": 46, "all": [9]}}

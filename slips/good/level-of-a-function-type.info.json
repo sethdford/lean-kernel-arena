@@ -1,0 +1,1 @@
+{"description": "The correct twin of `bad/level-of-a-function-type`. That file is for this mistake: `Type → Prop` is taken to be in a universe that is too small for it."}

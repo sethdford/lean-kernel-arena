@@ -1,0 +1,1 @@
+{"description": "The correct twin of `bad/undeclared-level-of-a-constant`. That file is for this mistake: A constant is used at a level that the declaration does not have."}

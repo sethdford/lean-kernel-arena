@@ -1,0 +1,1 @@
+{"description": "The correct twin of `bad/imax-is-not-max`. That file is for this mistake: `imax u v` becomes `max u v` when the levels of a definition are filled in."}

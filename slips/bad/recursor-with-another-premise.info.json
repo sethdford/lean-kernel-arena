@@ -1,0 +1,1 @@
+{"description": "The mistake that this file is for: The recursor of a type with one element asks for a proof of `T` in place of the case of that element."}

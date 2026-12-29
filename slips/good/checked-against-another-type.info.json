@@ -1,0 +1,1 @@
+{"description": "The correct twin of `bad/checked-against-another-type`. That file is for this mistake: A function that occurs twice is known to be checked, but not against which type."}

@@ -1,0 +1,38 @@
+{"meta":{"exporter":{"name":"lean4export","version":"3.2.0"},"format":{"version":"3.2.0"},"lean":{"githash":"generated","version":"4.38.0-rc1"}}}
+{"in": 1, "str": {"pre": 0, "str": "F"}}
+{"ie": 0, "sort": 0}
+{"ie": 1, "bvar": 0}
+{"in": 2, "str": {"pre": 0, "str": "x"}}
+{"ie": 2, "forallE": {"type": 0, "body": 1, "name": 2, "binderInfo": "default"}}
+{"def": {"name": 1, "levelParams": [], "type": 0, "value": 2, "all": [1], "hints": {"regular": 1}, "safety": "safe"}}
+{"in": 3, "str": {"pre": 0, "str": "T"}}
+{"ie": 3, "bvar": 1}
+{"ie": 4, "forallE": {"type": 1, "body": 3, "name": 2, "binderInfo": "default"}}
+{"ie": 5, "forallE": {"type": 0, "body": 4, "name": 2, "binderInfo": "default"}}
+{"def": {"name": 3, "levelParams": [], "type": 0, "value": 5, "all": [3], "hints": {"regular": 1}, "safety": "safe"}}
+{"in": 4, "str": {"pre": 0, "str": "yes"}}
+{"ie": 6, "const": {"name": 3, "us": []}}
+{"ie": 7, "lam": {"type": 1, "body": 1, "name": 2, "binderInfo": "default"}}
+{"ie": 8, "lam": {"type": 0, "body": 7, "name": 2, "binderInfo": "default"}}
+{"thm": {"name": 4, "levelParams": [], "type": 6, "value": 8, "all": [4]}}
+{"in": 5, "str": {"pre": 0, "str": "S"}}
+{"in": 6, "str": {"pre": 0, "str": "a"}}
+{"in": 7, "str": {"pre": 0, "str": "b"}}
+{"il": 1, "param": 6}
+{"il": 2, "param": 7}
+{"il": 3, "imax": [1, 2]}
+{"il": 4, "succ": 3}
+{"ie": 9, "sort": 4}
+{"ie": 10, "sort": 3}
+{"def": {"name": 5, "levelParams": [6, 7], "type": 9, "value": 10, "all": [5], "hints": {"regular": 1}, "safety": "safe"}}
+{"in": 8, "str": {"pre": 0, "str": "cast"}}
+{"in": 9, "str": {"pre": 0, "str": "u"}}
+{"in": 10, "str": {"pre": 0, "str": "v"}}
+{"il": 5, "param": 9}
+{"il": 6, "param": 10}
+{"il": 7, "imax": [5, 6]}
+{"ie": 11, "sort": 7}
+{"ie": 12, "const": {"name": 5, "us": [5, 6]}}
+{"ie": 13, "forallE": {"type": 11, "body": 12, "name": 2, "binderInfo": "default"}}
+{"ie": 14, "lam": {"type": 11, "body": 1, "name": 2, "binderInfo": "default"}}
+{"def": {"name": 8, "levelParams": [9, 10], "type": 13, "value": 14, "all": [8], "hints": {"regular": 1}, "safety": "safe"}}

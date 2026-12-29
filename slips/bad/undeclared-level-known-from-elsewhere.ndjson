@@ -1,0 +1,37 @@
+{"meta":{"exporter":{"name":"lean4export","version":"3.2.0"},"format":{"version":"3.2.0"},"lean":{"githash":"generated","version":"4.38.0-rc1"}}}
+{"in": 1, "str": {"pre": 0, "str": "F"}}
+{"ie": 0, "sort": 0}
+{"ie": 1, "bvar": 0}
+{"in": 2, "str": {"pre": 0, "str": "x"}}
+{"ie": 2, "forallE": {"type": 0, "body": 1, "name": 2, "binderInfo": "default"}}
+{"def": {"name": 1, "levelParams": [], "type": 0, "value": 2, "all": [1], "hints": {"regular": 1}, "safety": "safe"}}
+{"in": 3, "str": {"pre": 0, "str": "T"}}
+{"ie": 3, "bvar": 1}
+{"ie": 4, "forallE": {"type": 1, "body": 3, "name": 2, "binderInfo": "default"}}
+{"ie": 5, "forallE": {"type": 0, "body": 4, "name": 2, "binderInfo": "default"}}
+{"def": {"name": 3, "levelParams": [], "type": 0, "value": 5, "all": [3], "hints": {"regular": 1}, "safety": "safe"}}
+{"in": 4, "str": {"pre": 0, "str": "yes"}}
+{"ie": 6, "const": {"name": 3, "us": []}}
+{"ie": 7, "lam": {"type": 1, "body": 1, "name": 2, "binderInfo": "default"}}
+{"ie": 8, "lam": {"type": 0, "body": 7, "name": 2, "binderInfo": "default"}}
+{"thm": {"name": 4, "levelParams": [], "type": 6, "value": 8, "all": [4]}}
+{"in": 5, "str": {"pre": 0, "str": "first"}}
+{"in": 6, "str": {"pre": 0, "str": "u"}}
+{"il": 1, "param": 6}
+{"ie": 9, "sort": 1}
+{"ie": 10, "forallE": {"type": 9, "body": 0, "name": 2, "binderInfo": "default"}}
+{"ie": 11, "lam": {"type": 10, "body": 3, "name": 2, "binderInfo": "default"}}
+{"ie": 12, "bvar": 2}
+{"ie": 13, "lam": {"type": 9, "body": 12, "name": 2, "binderInfo": "default"}}
+{"ie": 14, "app": {"fn": 11, "arg": 13}}
+{"ie": 15, "lam": {"type": 1, "body": 14, "name": 2, "binderInfo": "default"}}
+{"ie": 16, "lam": {"type": 0, "body": 15, "name": 2, "binderInfo": "default"}}
+{"thm": {"name": 5, "levelParams": [6], "type": 5, "value": 16, "all": [5]}}
+{"in": 7, "str": {"pre": 0, "str": "second"}}
+{"ie": 17, "forallE": {"type": 6, "body": 5, "name": 2, "binderInfo": "default"}}
+{"ie": 18, "lam": {"type": 3, "body": 1, "name": 2, "binderInfo": "default"}}
+{"ie": 19, "app": {"fn": 18, "arg": 14}}
+{"ie": 20, "lam": {"type": 1, "body": 19, "name": 2, "binderInfo": "default"}}
+{"ie": 21, "lam": {"type": 0, "body": 20, "name": 2, "binderInfo": "default"}}
+{"ie": 22, "lam": {"type": 6, "body": 21, "name": 2, "binderInfo": "default"}}
+{"thm": {"name": 7, "levelParams": [], "type": 17, "value": 22, "all": [7]}}

@@ -1,0 +1,14 @@
+description: |
+  Small files that are wrong in one place, each with a twin of the same name that is the same construction without the mistake.
+  Each pair is for one mistake that a checker could make, such as comparing two function types by their codomains alone.
+  Eleven of the 27 wrong files end in a proof of `F := ∀ p : Prop, p`. None has an axiom, and 18 have no inductive type.
+
+  They were found by planting mistakes in a checker, one at a time, and keeping files that notice one which no other test here
+  noticed.
+# Lean does not elaborate the wrong files, so lean4export cannot produce them.
+dir: slips
+multiple: true
+timeout: 60
+run: |
+  mkdir -p "$OUT"
+  cp -r good bad "$OUT"/

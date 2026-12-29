@@ -1,0 +1,1 @@
+{"description": "The correct twin of `bad/quotient-of-something-else`. That file is for this mistake: `Quot.lift` computes on every constant with three arguments, and not on `Quot.mk` alone."}

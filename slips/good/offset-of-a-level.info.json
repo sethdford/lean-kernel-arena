@@ -1,0 +1,1 @@
+{"description": "The correct twin of `bad/offset-of-a-level`. That file is for this mistake: `u + 2 ≤ max 2 (u + 1)` is taken to hold, which it does for `u = 0` alone."}
